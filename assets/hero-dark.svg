@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 184" role="img" aria-label="Luca de Martino - PhD Research at Scuola Superiore Sant'Anna">
+  <rect x="0.5" y="0.5" width="899" height="183" rx="10" fill="#0a1828" stroke="#27415c" stroke-width="1"/>
+
+  <text x="36" y="38" fill="#6db3f2" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600" letter-spacing="1.1">SCUOLA SUPERIORE SANT'ANNA · PISA, ITALY</text>
+  <text x="864" y="38" text-anchor="end" fill="#93a8bb" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" letter-spacing="0.9">PHD RESEARCH · COMPUTER VISION</text>
+
+  <line x1="36" y1="54" x2="864" y2="54" stroke="#27415c" stroke-width="1"/>
+
+  <text x="36" y="96" fill="#e3ecf4" font-family="Georgia, 'Times New Roman', serif" font-size="34" font-weight="700" letter-spacing="-0.4">Luca de Martino</text>
+
+  <text x="36" y="126" fill="#93a8bb" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="400">Real-time anomaly segmentation and embedded deployment for autonomous driving and railway perception.</text>
+
+  <rect x="36" y="144" width="166" height="24" rx="5" fill="#16304a" stroke="#27415c" stroke-width="1"/>
+  <text x="119" y="160" text-anchor="middle" fill="#e3ecf4" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">Anomaly Segmentation</text>
+
+  <rect x="212" y="144" width="136" height="24" rx="5" fill="#16304a" stroke="#27415c" stroke-width="1"/>
+  <text x="280" y="160" text-anchor="middle" fill="#e3ecf4" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">TensorRT · CUDA</text>
+
+  <rect x="358" y="144" width="144" height="24" rx="5" fill="#16304a" stroke="#27415c" stroke-width="1"/>
+  <text x="430" y="160" text-anchor="middle" fill="#e3ecf4" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">Road &amp; Railways</text>
+</svg>
