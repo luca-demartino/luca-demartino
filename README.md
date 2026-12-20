@@ -1,8 +1,8 @@
 # Computer Vision Researcher
 
-I make computer vision models run in real time on embedded hardware. I’m a PhD student at the [ReTiS Lab, Sant’Anna School of Advanced Studies](https://retis.santannapisa.it/team-members/luca-de-martino/), working on anomaly segmentation and sensor fusion. In [Towards Real-Time PixOOD](https://arxiv.org/abs/2607.28483), accepted at the Efficient Deep Learning workshop of ICANN 2026, we cut pixel-level anomaly segmentation on a Jetson AGX Orin from 240.2 to 13.34 ms per frame.
+I build computer vision systems that run in real time on embedded hardware. I’m a PhD student at the [ReTiS Lab, Sant’Anna School of Advanced Studies](https://retis.santannapisa.it/team-members/luca-de-martino/) in Pisa, working on real-time perception, embedded inference, anomaly segmentation and sensor fusion. I’m now exploring how vision-language and vision-language-action models behave on edge devices.
 
-I’m now exploring how edge deployment changes the latency and outputs of vision-language and vision-language-action models.
+`Real-time perception` · `Embedded inference` · `Anomaly segmentation` · `Sensor fusion`
 
 [Featured projects](#featured-projects) · [Google Scholar](https://scholar.google.com/citations?user=e5IBZeIAAAAJ) · [LinkedIn](https://www.linkedin.com/in/luca-demartino/)
 
