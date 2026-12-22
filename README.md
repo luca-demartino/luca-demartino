@@ -19,15 +19,6 @@ The comparisons use DINOv2-RS in FP16 at a nominal 640 px long side on each devi
 
 [Inspect road and railway masks](https://arxiv.org/html/2607.28483v1#S3.F1) · [Benchmark protocol](https://arxiv.org/html/2607.28483v1#S5.SS3) · [Read the paper](https://arxiv.org/abs/2607.28483)
 
-<details>
-<summary>Why the evaluation area matters</summary>
-
-On LostAndFound, the Cityscapes-trained DINOv2 configuration achieved 87.46% pixel-level average precision (AP) under the standard road-region protocol and 0.20% in full-frame evaluation. Removing the ignore mask includes off-road false positives that the road-region protocol excludes.
-
-[See the evaluation protocols](https://arxiv.org/html/2607.28483v1#S5.SS2)
-
-</details>
-
 ### Dependable lane keeping
 
 For my master’s thesis with TU Graz, I developed a lane-keeping system that compares trajectories estimated by two detectors from the same camera. In CARLA, a threshold on Symmetrized Segment-Path Distance triggered a switch to the backup trajectory, a reduction in target speed, and a driver takeover request.
