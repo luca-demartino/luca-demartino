@@ -1,37 +1,24 @@
-# Computer Vision Researcher
+# Luca de Martino
 
-I build computer vision systems that run in real time on embedded hardware. I’m a PhD student at the [ReTiS Lab, Sant’Anna School of Advanced Studies](https://retis.santannapisa.it/team-members/luca-de-martino/) in Pisa, working on real-time perception, embedded inference, anomaly segmentation and sensor fusion. I’m now exploring how vision-language and vision-language-action models behave on edge devices.
+I'm a PhD student at the [ReTiS Lab](https://retis.santannapisa.it/team-members/luca-de-martino/) of Sant'Anna School of Advanced Studies in Pisa. I work on cameras for cars and trains: noticing an obstacle that the network was never trained to recognize, and doing it fast enough on the computer inside the vehicle.
 
-`Real-time perception` · `Embedded inference` · `Anomaly segmentation` · `Sensor fusion`
+Most of my time goes into anomaly segmentation and into moving networks from PyTorch to ONNX and TensorRT, then measuring time and energy on the board. Right now I'm studying how vision-language and vision-language-action models change when they run on the same boards.
 
-[Featured projects](#featured-projects) · [Google Scholar](https://scholar.google.com/citations?user=e5IBZeIAAAAJ) · [LinkedIn](https://www.linkedin.com/in/luca-demartino/)
+[Google Scholar](https://scholar.google.com/citations?user=e5IBZeIAAAAJ) · [LinkedIn](https://www.linkedin.com/in/luca-demartino/)
 
-## Featured projects
+## Projects
 
-### Real-Time PixOOD
+**Real-Time PixOOD.** An anomaly segmentation method, rewritten to run entirely on the GPU and measured on a desktop card and on a Jetson board. [Paper](https://arxiv.org/abs/2607.28483)
 
-[PixOOD](https://arxiv.org/abs/2405.19882) detects anomalies at the pixel level. Our work moves its original CPU scoring stage to the GPU and compiles the full inference pipeline from ONNX graphs into TensorRT engines.
-
-- **Jetson AGX Orin:** from **240.2 to 13.34 ms per frame**, about **18× faster** and **75.1 FPS**.
-- **RTX 4060:** from **109.4 to 5.51 ms per frame**, about **20× faster** and **181.6 FPS**.
-
-The comparisons use DINOv2-RS in FP16 at a nominal 640 px long side on each device. Latency is averaged over 2,000 inference runs per configuration and excludes image loading and normalization.
-
-[Inspect road and railway masks](https://arxiv.org/html/2607.28483v1#S3.F1) · [Benchmark protocol](https://arxiv.org/html/2607.28483v1#S5.SS3) · [Read the paper](https://arxiv.org/abs/2607.28483)
-
-### Dependable lane keeping
-
-For my master’s thesis with TU Graz, I developed a lane-keeping system that compares trajectories estimated by two detectors from the same camera. In CARLA, a threshold on Symmetrized Segment-Path Distance triggered a switch to the backup trajectory, a reduction in target speed, and a driver takeover request.
-
-[Watch simulation 1](https://www.youtube.com/watch?v=-zR6f3O3svg) · [Watch simulation 2](https://www.youtube.com/watch?v=kDk-BgQZnco)
+**Dependable lane keeping.** My master's thesis with TU Graz. Two lane detectors watch the same road. When their trajectories drift apart, the car switches to the backup, slows down and asks the driver to take over. Tested in CARLA. [Simulation 1](https://www.youtube.com/watch?v=-zR6f3O3svg) · [Simulation 2](https://www.youtube.com/watch?v=kDk-BgQZnco)
 
 <details>
-<summary>Earlier university projects</summary>
+<summary>University projects</summary>
 
-- [Sarcasm Detector](https://github.com/luca-demartino/Sarcasm-Detector) compares headline representations and classical and neural classifiers.
-- [Customer purchase analysis](https://github.com/luca-demartino/Data-Mining-Project) combines customer clustering, spending-category prediction, and sequential basket mining.
-- [Neural network classification and regression](https://github.com/luca-demartino/Machine-Learning-Project) covers MONK classification and ML-CUP regression in Keras and PyTorch, with a support vector regression baseline.
-- [Matrix 2-norm estimation](https://github.com/luca-demartino/CM-Project) compares gradient descent and nonlinear conjugate-gradient variants on a spectral-norm objective.
-- [Parallel Jacobi solver](https://github.com/luca-demartino/Parallel-Jacobi) compares sequential C++, native threads, and FastFlow across system sizes and worker counts.
+- [Sarcasm Detector](https://github.com/luca-demartino/Sarcasm-Detector): telling sarcastic headlines from real ones, with classical and neural classifiers.
+- [Customer purchase analysis](https://github.com/luca-demartino/Data-Mining-Project): customer clustering, spending prediction and basket mining.
+- [Neural networks](https://github.com/luca-demartino/Machine-Learning-Project): MONK classification and ML-CUP regression in Keras and PyTorch, against a support vector regression baseline.
+- [Matrix 2-norm](https://github.com/luca-demartino/CM-Project): gradient descent against nonlinear conjugate gradient.
+- [Parallel Jacobi solver](https://github.com/luca-demartino/Parallel-Jacobi): sequential C++, native threads and FastFlow.
 
 </details>
